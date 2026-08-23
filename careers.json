@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ai_engineer",
+    "name": "AI Engineer",
+    "icon": "🤖",
+    "short_description": "Build intelligent applications using machine learning and modern AI tools.",
+    "detailed_description": "AI Engineers turn models into useful products. They combine software engineering, data, machine learning, and deployment skills.",
+    "what_they_do": "Design, train, integrate, test, and deploy AI systems that solve practical problems.",
+    "skills": ["Python", "Mathematics", "Statistics", "Machine Learning", "Deep Learning", "Generative AI", "Prompt Engineering", "Deployment"],
+    "roadmap_stages": ["Python foundations", "Git & GitHub", "Mathematics", "Statistics", "Machine Learning", "Deep Learning", "Generative AI", "Deployment"],
+    "difficulty": "Advanced"
+  },
+  {
+    "id": "ml_engineer",
+    "name": "Machine Learning Engineer",
+    "icon": "🧠",
+    "short_description": "Train, improve, and productionize predictive machine learning models.",
+    "detailed_description": "Machine Learning Engineers create reliable model pipelines and connect predictive models to real software systems.",
+    "what_they_do": "Prepare data, train models, measure results, automate experiments, and ship maintainable ML services.",
+    "skills": ["Python", "Mathematics", "Statistics", "Machine Learning", "Prompt Engineering", "SQL", "Model Evaluation", "Deployment"],
+    "roadmap_stages": ["Python", "Data handling", "Mathematics", "Statistics", "Supervised learning", "Unsupervised learning", "Model deployment"],
+    "difficulty": "Advanced"
+  },
+  {
+    "id": "software_developer",
+    "name": "Software Developer",
+    "icon": "💻",
+    "short_description": "Create useful software applications, websites, and digital tools.",
+    "detailed_description": "Software Developers translate ideas into maintainable applications by solving problems with code and collaborating with teams.",
+    "what_they_do": "Plan features, write code, test behavior, review changes, and improve applications over time.",
+    "skills": ["Programming", "Python", "Problem Solving", "Web Development", "Git & GitHub", "Databases", "Testing"],
+    "roadmap_stages": ["Programming basics", "Data structures", "Git & GitHub", "Web development", "Databases", "Testing", "Projects"],
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "data_scientist",
+    "name": "Data Scientist",
+    "icon": "📊",
+    "short_description": "Use data, statistics, and experiments to answer important questions.",
+    "detailed_description": "Data Scientists explore messy datasets, discover patterns, and communicate evidence that supports better decisions.",
+    "what_they_do": "Collect, clean, visualize, analyze, model, and explain data for technical and non-technical audiences.",
+    "skills": ["Python", "Statistics", "Mathematics", "SQL", "Data Visualization", "Machine Learning", "Communication"],
+    "roadmap_stages": ["Python", "SQL", "Statistics", "Data cleaning", "Visualization", "Machine learning", "Storytelling with data"],
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": "cybersecurity_engineer",
+    "name": "Cybersecurity Engineer",
+    "icon": "🛡️",
+    "short_description": "Protect systems, networks, applications, and data from security threats.",
+    "detailed_description": "Cybersecurity Engineers build defensive controls and investigate weaknesses across software, networks, and infrastructure.",
+    "what_they_do": "Monitor systems, assess risk, harden infrastructure, investigate incidents, and teach secure practices.",
+    "skills": ["Networking", "Security", "Linux", "Python", "Problem Solving", "Web Security", "Cloud"],
+    "roadmap_stages": ["Computer basics", "Networking", "Linux", "Security principles", "Ethical testing", "Incident response", "Cloud security"],
+    "difficulty": "Advanced"
+  },
+  {
+    "id": "software_tester",
+    "name": "Software Tester / QA Engineer",
+    "icon": "🧪",
+    "short_description": "Help teams release dependable software through thoughtful testing.",
+    "detailed_description": "QA Engineers look at software from a user's perspective and create repeatable checks that prevent regressions.",
+    "what_they_do": "Design test cases, report defects, automate repetitive checks, and improve product quality with the team.",
+    "skills": ["Testing", "Problem Solving", "Programming", "Web Development", "SQL", "API Testing", "Communication"],
+    "roadmap_stages": ["Testing foundations", "Test case design", "Bug tracking", "Web testing", "SQL basics", "Automation", "Continuous testing"],
+    "difficulty": "Intermediate"
+  }
+]
